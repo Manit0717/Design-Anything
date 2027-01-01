@@ -23,6 +23,16 @@ Try this brief
 | Build | [Scene](skills/design-scene/SKILL.md), [Motion](skills/design-motion/SKILL.md), [Architecture](skills/design-architecture/SKILL.md), [Integration](skills/design-integration/SKILL.md) |
 | Verify and ship | [Accessibility](skills/design-accessibility/SKILL.md), [Performance](skills/design-performance/SKILL.md), [Browser testing](skills/design-testing/SKILL.md), [Review](skills/design-review/SKILL.md), [Delivery](skills/design-delivery/SKILL.md) |
 
+## Generate a working prototype
+
+Copy [the example brief](apex-studio/brief.json), replace its content and choose a new destination directory. Python 3.10+ is sufficient.
+
+    python3 apex-studio/scripts/engine.py apex-studio/brief.json prototype
+
+Open prototype/index.html. The engine resolves theme aliases, adjusts solid text colors to meet 4.5 to 1 contrast, generates a fluid type scale and samples a damped spring for the opening motion. The project plan contains parallel task stages, transitive impact, viewport-specific camera distances and p75 summaries for supplied measurements. The starter is a static page. The interactive 3D gallery below is a separate implementation.
+
+[Verification by repository](VERIFICATION.md) · [Engine checks](tools/test_engine.py) · [Optional tool adapters](apex-studio/scripts/bridge.py)
+
 ## Find a technique
 
 Search original workflows and source locations, calculate a camera fit and text contrast, or test the pack. These commands use the Python standard library.

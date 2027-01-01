@@ -1,0 +1,12 @@
+{
+ "title":"Contour / Study 01",
+ "headline":"A lamp cut from daylight.",
+ "summary":"A fictional lighting study in folded paper and warm white light.",
+ "action":"See construction notes",
+ "details":{"Fold":"A single radial pleat repeats around the shade.","Light":"The diffuser softens the silhouette of the inner support."},
+ "colors":{"paper":"#f5f3eb","surface":"$paper","text":"#212923","action":"#aa9977"},
+ "radius":2,
+ "viewports":[[360,800],[768,1024],[1440,900]],
+ "tasks":{"brief":[],"model":["brief"],"copy":["brief"],"page":["copy","model"],"review":["page"]},
+ "metrics":{}
+}
