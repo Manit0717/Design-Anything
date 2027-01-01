@@ -25,6 +25,14 @@ with sync_playwright() as api:
       data=p.evaluate('canvas.toDataURL()')
       Path(f'images/form{i}-{j}.png').write_bytes(base64.b64decode(data.split(',')[1]))
     p.click('nav button:last-child')
+   p.click('#compare')
+   p.wait_for_function('Array.from(document.images).every(x=>x.naturalWidth>0)')
+   p.screenshot(path=f'images/compare-{name}.png')
+   p.keyboard.press('Escape')
+   assert p.evaluate("document.activeElement.id==='compare'")
+   p.click('#compare')
+   p.get_by_role('dialog').get_by_role('button',name='Copper').click()
+   assert p.evaluate('tone===1')
    assert p.inner_text('#num')=='1'
    p.press('canvas','ArrowRight');assert p.evaluate('m.rotation.y>-.5')
    p.click('#play');assert p.evaluate('playing')
@@ -42,3 +50,12 @@ with sync_playwright() as api:
   bg=Image.new('RGB',im.size,'#f6f5ef');bg.paste(im,mask=im.getchannel('A'))
   frames.append(bg)
  frames[0].save('images/turn.gif',save_all=True,append_images=frames[1:]+frames[-2:0:-1],duration=80,loop=0)
+
+ p.route('**/three.min.js',lambda route:route.abort())
+ p.goto('http://127.0.0.1:8456/')
+ p.click('nav button:last-child')
+ p.click('[aria-label=Cobalt]')
+ p.wait_for_function("document.querySelector('figure img').naturalWidth>0")
+ assert p.locator('figure img').get_attribute('alt')=='Silk Knot in Cobalt'
+ assert not errors,errors
+ print('Fallback passed')

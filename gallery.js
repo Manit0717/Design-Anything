@@ -19,7 +19,7 @@ function pause(value){
 }
 function update(){
  document.querySelectorAll('.sw').forEach((b,j)=>b.setAttribute('aria-pressed',j===tone))
- if(!r){$('figure img').src='images/form'+i+'-'+tone+'.png';return}
+ if(!r){$('figure img').alt=titles[i]+' in '+finishes[tone];$('figure img').src='images/form'+i+'-'+tone+'.png';return}
  m.material.uniforms.tint.value.set(...[[1,1,1],[1,.53,.31],[.2,.34,1]][tone])
  r.render(s,c)
 }
@@ -77,11 +77,36 @@ function init(){
  canvas.onlostpointercapture=()=>drag=null
  canvas.onpointermove=e=>{if(drag){m.rotation.y+=(e.clientX-drag.clientX)*.012;m.rotation.x+=(e.clientY-drag.clientY)*.012;drag=e;update()}}
  canvas.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();pause(false);m.rotation['Left Right'.includes(e.key.slice(5))?'y':'x']+=['ArrowLeft','ArrowUp'].includes(e.key)?-.16:.16;update()}}
+ canvas.addEventListener('webglcontextlost',fallback)
  r.setAnimationLoop(t=>{if(playing){m.rotation.y+=Math.min(50,t-previous)*.00028;update()}previous=t})
 }
 pause(playing)
-try{init()}catch(error){
- console.warn(error);r=null;canvas.replaceWith(document.createElement('img'))
+function fallback(){
+ if(!canvas.isConnected)return
+ if(r)r.setAnimationLoop(null)
+ r=null;canvas.replaceWith(document.createElement('img'))
  $('#play').hidden=true;$('#play').style.display='none';$('footer>span').textContent='Still view'
 }
+try{init()}catch(error){console.warn(error);fallback()}
 show(0)
+const modal=$('dialog')
+let resume=false
+$('#compare').onclick=()=>{
+ resume=playing
+ pause(false)
+ $('#title').textContent=titles[i]+' / Finishes'
+ $('#samples').replaceChildren()
+ finishes.forEach((finish,j)=>{
+  const button=document.createElement('button')
+  const image=new Image()
+  image.src='images/form'+i+'-'+j+'.png'
+  image.alt=''
+  button.append(image,finish)
+  button.setAttribute('aria-pressed',tone===j)
+  button.onclick=()=>{tone=j;update();modal.close()}
+  $('#samples').append(button)
+ })
+ modal.showModal()
+}
+$('#close').onclick=()=>modal.close()
+modal.onclose=()=>{pause(resume&&!motion.matches);$('#compare').focus()}

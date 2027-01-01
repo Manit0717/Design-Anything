@@ -1,0 +1,52 @@
+Source	Root signal only	Root files
+https://github.com/shareAI-lab/learn-claude-code/tree/448c75bb596917ad196cc1fb7558f459c5c50fdd	MIT signal	LICENSE
+https://github.com/multica-ai/andrej-karpathy-skills/tree/2c606141936f1eeef17fa3043a72095b4765b9c2	MIT per README	
+https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195	MIT signal	LICENSE
+https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67	MIT signal	LICENSE
+https://github.com/garrytan/gstack/tree/1ec93813b05036cc3e3d9121818985d8acf0cbfd	MIT signal	LICENSE
+https://github.com/affaan-m/ECC/tree/7764fe5576f6f9bafc03b2d89421a3c3fa4cf9a3	MIT signal	LICENSE
+https://github.com/Yeachan-Heo/oh-my-claudecode/tree/3531abcce758c9170637699c86a1830accf76075	MIT signal	LICENSE
+https://github.com/coleam00/Archon/tree/ff96ba7335bdf31ba628ec304b0b3026a5aaf894	MIT signal	LICENSE
+https://github.com/Leonxlnx/taste-skill/tree/033b4aa63209158a6a8dd90c8a20bc2e782efbca	MIT signal	LICENSE
+https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070	Review per skill	
+https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581	MIT signal	LICENSE
+https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045	MIT signal	LICENSE
+https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241	Apache signal	LICENSE
+https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c	MIT signal	LICENSE
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6	MIT signal	LICENSE
+https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907dbc61b73e6827ded415c96139d13a2	Apache README / individual terms	
+https://github.com/OthmanAdi/planning-with-files/tree/9aad6a45c050258d7d90aee304f18338f073f45a	MIT signal	LICENSE
+https://github.com/thedotmack/claude-mem/tree/790093ff8449a213253d6579cb4063cf0d5ddfbf	Apache signal	LICENSE
+https://github.com/colbymchenry/codegraph/tree/1edc68da714260395e18c9b0afef65ebfabfde93	MIT signal	LICENSE
+https://github.com/Graphify-Labs/graphify/tree/ceb04c798b4043608bfa890b1eb2483cd0abc16f	MIT and Apache files	LICENSE,LICENSE-MIT
+https://github.com/yamadashy/repomix/tree/7ab832acf1482f4aa85b1cb013498a8b997e1dfa	MIT signal	LICENSE
+https://github.com/rohitg00/agentmemory/tree/93d105aeee52479eb7a761b82680251071e80d10	Apache signal	LICENSE
+https://github.com/gastownhall/beads/tree/c6a5e46899a62e157cfc792615b2437ecc17935e	MIT signal	LICENSE
+https://github.com/multica-ai/multica/tree/394e6357c370366103cc6766943c1355532644f7	Multica custom	LICENSE
+https://github.com/firecrawl/firecrawl/tree/ec940138f15c4e46c958b498e635e1c55eb7bf74	AGPL	LICENSE
+https://github.com/farion1231/cc-switch/tree/39a86ea78927759cd461442060c23eacaa2e8133	MIT signal	LICENSE
+https://github.com/upstash/context7/tree/b289978345e11765b8e84b1875c701c222ccfee3	MIT signal	LICENSE
+https://github.com/BloopAI/vibe-kanban/tree/09576b3e6589abe3ee11d090fc1abd506bc39272	Apache signal	LICENSE
+https://github.com/github/github-mcp-server/tree/abadc771cdadacb4de16dc59dd8faf748ee82ab6	MIT signal	LICENSE
+https://github.com/microsoft/playwright-mcp/tree/75f4181ec2bb2517c8483f28540f4d7805a589e8	Apache signal	LICENSE
+https://github.com/oraios/serena/tree/8fbaa08f2eb668316f7e9261fb595fe8f255561e	GPL application / MIT SolidLSP	LICENSE
+https://github.com/musistudio/claude-code-router/tree/6b6ca0cbc47398fb95d55cf01cc5734d45da1130	MIT signal	LICENSE
+https://github.com/punkpeye/awesome-mcp-servers/tree/98636ddf7060cf63852506e5b4c211c18baa6863	MIT signal	LICENSE
+https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/tree/162db92f54d717d8ebd12292e155aeef32bb4b3c	GPL	LICENSE.md
+https://github.com/shanraisshan/claude-code-best-practice/tree/7e481724ddf2e0b3c0e2f028bbf96e5a08d77070	MIT signal	LICENSE
+https://github.com/openai/codex-plugin-cc/tree/db52e28f4d9ded852ab3942cea316258ae4ef346	Apache signal	LICENSE
+https://github.com/jarrodwatts/claude-hud/tree/932c5de9578b182f025b781665eb745c1b4cd6f0	MIT signal	LICENSE
+https://github.com/rtk-ai/rtk/tree/33b7d8bbf049665a2092c3b2817087635f9ebe6f	Apache signal	LICENSE
+https://github.com/headroomlabs-ai/headroom/tree/2d0fb057b7fdd7367197bf9ee972603c181d06a9	Apache signal	LICENSE
+https://github.com/JuliusBrussee/caveman/tree/95227c7c981aa64e97c2398cb3d704e2612fe4b7	Mixed Apache and MIT	LICENSE,LICENSE-MIT,LICENSING.md
+https://github.com/meta/astryx/tree/3b78dfcd5a9ac36e5044b9def12da644fc216522	MIT signal	LICENSE
+https://github.com/Nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92	MIT signal	LICENSE
+https://github.com/pbakaus/impeccable/tree/e61499416c2ba80859b505233b423997b538ab8e	Apache signal	LICENSE
+https://github.com/emilkowalski/skills/tree/3ee2f065beba5b627beba0217d79d17b9c2a8423	MIT signal	LICENSE
+https://github.com/heydamir/unslop/tree/86c7e48a902b3ebab404a79489efdf16ae068773	CC BY 4.0	LICENSE
+https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97	MIT per README	
+https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760	MIT signal	LICENSE
+https://github.com/Jakubantalik/transitions.dev/tree/cc33d357f8b58122b30d722fd08468a16ca30716	Custom content / MIT tooling	LICENSE
+https://github.com/vercel/ai-elements/tree/3f8282d135ca36a51120a3400c9ff5e12bc1dc51	Apache signal	LICENSE
+https://github.com/greensock/GSAP/tree/5e6c35ff8eedea12d4f229129def635277d8b0f2	GSAP Standard, see package.json	
+https://github.com/morluto/rea/tree/b945c9c83362fc49e12082378d09f77b2a386544	MIT signal	LICENSE

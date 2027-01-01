@@ -1,0 +1,51 @@
+workflow|Agent loops|Separate the next action, tool result and stop condition. Cap retries and preserve a failure example.|A rejected build leaves a useful diagnostic rather than an endless retry.
+workflow|Scope control|Write one user outcome and the smallest change that proves it. Challenge speculative configuration with a second concrete use.|Remove the new option and identify the test that actually fails.
+testing|Incremental delivery|Reproduce a visible defect, capture the failing assertion, implement a narrow repair and simplify after it passes.|Reverse the fix and see the same failure.
+review|Complexity review|Look for a native control or existing primitive before adding another dependency. Count new states and maintenance obligations.|Rebuild the flow with keyboard alone and compare the code paths.
+review|Role-based critique|Review the same preview as a first visitor, a maintainer and a returning user. Record one blocking task for each perspective.|Every finding has a route, reproduction and retest.
+workflow|Project conventions|Convert repeated conventions into scoped guidance. Keep build commands separate from style decisions.|A fresh checkout can run one documented validation without global state.
+workflow|Task routing|Assign each independent change a file boundary and integration contract. Serialize edits to shared design tokens.|Merge two changes and verify both against the shared contract.
+research|Knowledge retrieval|Index docs by package, version and heading. Retrieve the narrow section for a question and retain its source URL.|Compare an answer to the installed version.
+direction|Visual vocabulary|Pick a photographic viewpoint, type contrast and spacing rhythm that match the product. Reuse them across hero and detail.|Hide the wordmark and compare two routes for family resemblance.
+direction|Creative artifacts|Separate the governing visual idea from the delivery medium. Express the same motif in a page, poster and thumbnail.|Inspect at 160 pixels and full width.
+architecture|Interface design|Group behavior behind a small interface and test it as a consumer would. Keep rendering details private.|Swap a data adapter without editing page composition.
+architecture|Specialist contracts|Define inputs, output shape and invalid cases at the boundary between data, presentation and deployment.|Render a missing optional field without changing the layout.
+integration|Plugin packaging|Expose a small entry point and lazy-load optional tooling. Document required permissions and a no-plugin path.|Disable every integration and build the static page.
+testing|Browser diagnostics|Record a failing interaction with viewport and network conditions. Trace the responsible layout, request or handler.|Repeat after a cold reload and with slower data.
+direction|Design retrieval|Rank relevant patterns by normalized brief terms and rare matches. Compare coverage and veto patterns that conflict with accessibility.|Try a synonym and an unrelated brief to check ranking drift.
+integration|Connector discovery|Map each external action to an explicit capability, account and confirmation boundary.|An unavailable connection produces an actionable empty state.
+workflow|Durable planning|Keep decisions, remaining work and evidence in separate project notes. Update after each milestone.|Resume work from the last test result without replaying the entire conversation.
+research|Session recall|Record a solved symptom, its cause and the revision that fixed it. Retrieve by symptom before a repeat investigation.|Invalidate a note when its referenced function disappears.
+architecture|Change impact|Trace imports and call sites outward from a component. List direct consumers and shared styles before refactoring.|Exercise a route outside the component's home page.
+research|Concept graph|Connect screens to user tasks, tokens and components. Mark observed links separately from inferred relationships.|Follow a token to every affected screen and sample the render.
+research|Focused context|Package only the route, dependencies and relevant tests. Exclude secrets, builds and caches.|Inspect the manifest before sharing any context.
+research|Memory boundaries|Scope preferences by workspace and user. Record expiration and a way to correct stale information.|Change projects and ensure brand choices do not leak.
+workflow|Dependency graph|Give each deliverable blockers and a completion test. Start tasks with zero unmet blockers.|A cycle is reported before implementation starts.
+workflow|Handoffs|Assign one owner per change and publish the artifact path and acceptance result at handoff.|A reviewer can locate the exact build without asking for context.
+content|Content inventory|On authorized sources collect headings, canonical paths and media needs. Deduplicate URLs before mapping navigation.|Compare a sample against the rendered page.
+integration|Provider settings|Separate provider identity from preferences. Validate the target before switching and retain a previous configuration.|Failed validation leaves the active configuration intact.
+research|Current documentation|Resolve an exact library identity, then query its version for one API behavior. Keep a tiny executable example.|Run the example against the locked dependency.
+workflow|Parallel changes|Isolate experimental variations in separate worktrees. Compare the same acceptance criteria before merging.|No variation silently changes the shared baseline.
+delivery|Repository automation|Check owner, target branch and current revision. Publish a scoped diff and read back the remote commit.|Remote and local revision IDs agree.
+testing|Browser interaction|Locate controls by role and accessible name. Assert a state change after input and obtain fresh locators after navigation.|The flow survives a cosmetic class rename.
+architecture|Symbol edits|Locate the declaration and inbound references, edit the smallest meaningful symbol and run consumer tests.|No stale reference remains after a rename.
+integration|Routing policy|Route requests by supported features, time budget and declared fallback. Surface provider errors explicitly.|Unsupported input takes the fallback exactly once.
+integration|Tool selection|Choose the narrowest maintained connector that supports the operation. Check authentication requirements and data exposure.|A read-only task never requests write authority.
+content|Instruction boundaries|Separate examples and data from executable instructions. Define the desired response shape independently.|An instruction embedded in imported copy remains inert text.
+workflow|Local guidance|Keep project instructions short and place package-specific conventions beside the package.|A nested contributor can find the correct test command.
+review|Independent review|Review the proposed diff against the written brief and ask for evidence for each claimed fix.|A second pass catches an intentionally missing empty state.
+interface|Status visibility|Surface the current stage, pending work and recovery action. Disclose detail only when needed.|At narrow width the current operation still has a name.
+performance|Signal filtering|Summarize repeated output while retaining first failure, count and original exit status.|A collapsed log still identifies the offending file.
+performance|Context budgets|Deduplicate repetitive payloads and retain critical constraints verbatim. Measure size before and after.|Key requirements and diagnostics survive compression.
+content|Concise writing|Lead with the action and move optional background to details. Keep numbers, units and exceptions.|A reader predicts the outcome before selecting the control.
+system|Theme design|Split primitive values from semantic roles and component overrides. Change the theme at a subtree boundary.|Two themed surfaces coexist without global leakage.
+direction|Page composition|Establish audience and visible proof first. Choose a page structure before selecting decorative assets.|The opening viewport communicates an actual offer.
+review|Visual critique|Audit hierarchy, spacing and contrast independently. Correct one dominant defect and repeat the same capture.|Compare screenshots at identical dimensions and content.
+motion|Gesture response|Track displacement during contact. Settle using distance and velocity after release. Let interruption resume from the current position.|Reverse a drag halfway and verify continuity.
+direction|Editorial refinement|Replace stock labels with actual nouns and verbs. Align icon weight with nearby type and consolidate spacing steps.|Remove decoration and verify that hierarchy survives.
+architecture|React composition|Move shared state above cooperating controls. Split expensive client-only work from static content and start independent data requests together.|Inspect the waterfall and test with JavaScript delayed.
+motion|Timeline choreography|Use a common timeline label for related actions. Scope effects to the owning view and revert on unmount.|A remount produces one animation per trigger.
+motion|Transition selection|Map each state change to a consistent duration, property and easing. Provide an immediate alternative.|Rapid open-close cycles end with focus and visibility aligned.
+interface|Streaming responses|Render typed parts with stable identities. Distinguish pending, streaming, complete, cancelled and failed states.|Retry preserves the question and avoids duplicate text.
+motion|Scroll measurement|Separate measuring start and end positions from updating progress. Refresh measurements after layout changes.|Late font loading does not displace the final frame.
+research|Behavior reconstruction|On an owned interface observe inputs, timing and visible results. Change one variable and record uncertainty before implementing independently.|A new fixture reproduces the behavior without borrowing assets.
