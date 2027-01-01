@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orbit — Form studies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101518;color:#f4eee0;font:16px system-ui;padding:4vw 6vw}header,footer{display:flex;justify-content:space-between;border-block:1px solid #606765;padding:18px 0;font:13px monospace;letter-spacing:.12em}main{display:grid;grid-template-columns:38% 62%;align-items:center;min-height:72vh}h1{font:italic 12vw/.9 Georgia;margin:24px 0;letter-spacing:-.07em}p{max-width:29ch;line-height:1.6}label,small{color:#cefa78;font:14px monospace}input{width:100%;max-width:280px;display:block;accent-color:#cefa78;height:44px;margin:0}canvas{width:100%;display:block;aspect-ratio:1}section{padding:32px 0}@media(max-width:740px){main{grid-template-columns:100%}h1{font-size:23vw}section{padding-bottom:0}canvas{max-width:45vh;justify-self:center}}
+</style>
+<header>FORM STUDIES <span>01 / 01</span></header>
+<main><section><small>FIG. 01 &nbsp; TREFOIL</small><h1>Orbit</h1><p>One continuous loop threads through itself three times. Turn the sculpture to see where the strands cross.</p><label>Rotation &nbsp; <output id="degrees">0°</output><input type="range" min="0" max="360" value="0" step="1"></label></section>
+<canvas width="960" height="960" role="img" aria-label="A lime dotted tube forming a three-lobed knot"></canvas></main>
+<footer>SPATIAL ARCHIVE <span>PROTOTYPE</span></footer>
+<script>
+const ctx=document.querySelector('canvas').getContext('2d'),slider=document.querySelector('input'),{sin,cos,PI}=Math;
+function point(t,v){let r=2+cos(3*t)+.34*cos(v);return [r*cos(2*t),r*sin(2*t),sin(3*t)+.34*sin(v)]}
+const points=Array.from({length:360*24},(_,i)=>point(2*PI*Math.floor(i/24)/360,2*PI*(i%24)/24));
+function draw(){
+let a=slider.value*PI/180;document.querySelector('output').value=slider.value+'°';
+ctx.clearRect(0,0,960,960);
+points.map(([x,y,z])=>[x*cos(a)+z*sin(a),y,z*cos(a)-x*sin(a)]).sort((a,b)=>a[2]-b[2]).forEach(([x,y,z])=>{
+let k=1250/(10-z);ctx.fillStyle='hsl(80 87% '+(55+11*z)+'%)';ctx.beginPath();ctx.arc(480+x*k,480+y*k,k*.019,0,7);ctx.fill()})}
+slider.oninput=draw;draw()
+</script></html>
